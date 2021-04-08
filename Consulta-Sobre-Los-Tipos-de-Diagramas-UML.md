@@ -89,3 +89,7 @@ El diagrama de distribución UML muestra la arquitectura física de un sistema i
 Un nodo es un recurso físico capaz de ejecutar componentes de código..(Procesador) 
 ### Asociación 
 La asociación se refiere a la conexión física entre los nodos, como por ejemplo Ethernet. 
+![](https://diagramasuml.com/wp-content/uploads/2018/08/clasificacion-diagramas-1.png)
+# BIBLIOGRAFÍA
+https://diagramasuml.com/
+
