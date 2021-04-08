@@ -92,4 +92,4 @@ La asociación se refiere a la conexión física entre los nodos, como por ejemp
 ![](https://diagramasuml.com/wp-content/uploads/2018/08/clasificacion-diagramas-1.png)
 # BIBLIOGRAFÍA
 https://diagramasuml.com/
-
+https://www.teatroabadia.com/es/uploads/documentos/iagramas_del_uml.pdf
