@@ -76,7 +76,7 @@ El rol de la clase describe cómo se comporta un objeto. Los atributos del objet
 Los roles de asociación describen cómo se va a comportar una asociación en una situación particular. Se usan líneas simples etiquetadas con un estereotipo*. (ver al final del documento) 
 ### Mensajes 
 Contrariamente a los diagramas de secuencias, los diagramas de colaboración no tienen una manera explícita para denotar el tiempo, por lo que entonces enumeran a los mensajes en orden de ejecución. La numeración puede anidarse; por ejemplo, para mensajes anidados al mensaje número 1: 1.1, 1.2, 1.3, etc. . La condición para un mensaje se suele colocar entre corchetes. Para indicar un loop se usa * después de la numeración.
-1. ### 8. Diagrama de Componentes 
+1. 8. ### Diagrama de Componentes 
 Volver Un diagrama de componentes describe la organización de los componentes físicos de un sistema. Componente 
 Un componente es un bloque de construcción física del sistema. 
 ### Interfase 
